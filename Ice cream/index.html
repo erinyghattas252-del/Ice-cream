@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sweet Scoop - Your favorite ice cream destination">
+  <title>Sweet Scoop | Ice Cream Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- WELCOME INTRO -->
+<div class="welcome-screen" id="welcomeScreen">
+  <div class="welcome-decoration decoration-one"></div>
+  <div class="welcome-decoration decoration-two"></div>
+
+  <div class="welcome-content">
+    <span class="welcome-label">A WORLD FULL OF SWEETNESS</span>
+
+    <h1>Welcome to<br><span>Sweet Scoop!</span></h1>
+
+    <p>
+      Happiness comes in scoops.
+      Discover your favorite flavors and make every moment sweeter.
+    </p>
+
+    <button class="welcome-button" id="enterWebsite">
+      Explore Our World <span>↗</span>
+    </button>
+
+    <div class="welcome-bottom">
+      <span>MADE WITH LOVE ♡</span>
+      <span>FRESH · CREAMY · DELICIOUS</span>
+    </div>
+  </div>
+
+  <div class="welcome-visual">
+    <div class="welcome-circle"></div>
+    <img
+      src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=1000"
+      alt="Sweet Scoop ice cream"
+    >
+    <div class="welcome-sticker">SWEET<br>HAPPINESS<br>♡</div>
+    <span class="welcome-sparkle sparkle-one">✦</span>
+    <span class="welcome-sparkle sparkle-two">✧</span>
+  </div>
+</div>
+
+  <div class="announcement">
+    🍦 Sweet moments start here! Free delivery on orders over 300 EGP.
+  </div>
+
+  <header class="header">
+    <a href="#home" class="logo">SWEET<span>SCOOP.</span></a>
+
+    <nav class="navbar" id="navbar">
+      <a href="#home">Home</a>
+      <a href="#menu">Our Menu</a>
+      <a href="#offers">Offers</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">☾</button>
+      <button class="icon-btn cart-button" id="cartOpen" aria-label="Shopping cart">
+        🛒 <span id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">MADE WITH LOVE & SPRINKLES</span>
+        <h1>A little scoop of <span>happiness</span></h1>
+        <p>Discover your new favorite flavor. Fresh ingredients, delicious recipes, and sweet moments in every scoop.</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary">Explore Menu ↗</a>
+          <a href="#about" class="btn btn-outline">Our Story</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>20+</strong><small>Unique Flavors</small></div>
+          <div><strong>100%</strong><small>Fresh Ingredients</small></div>
+          <div><strong>5★</strong><small>Sweet Experience</small></div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=900" alt="Delicious ice cream">
+        <div class="floating-note">Made fresh<br>every day ♡</div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories section">
+      <div class="section-heading">
+        <span class="eyebrow">FIND YOUR FAVORITE</span>
+        <h2>Something for <span>everyone</span></h2>
+      </div>
+      <div class="category-list">
+        <button class="category-chip active" data-category="All">All Flavors</button>
+        <button class="category-chip" data-category="Classic">Classic</button>
+        <button class="category-chip" data-category="Chocolate">Chocolate</button>
+        <button class="category-chip" data-category="Fruit">Fruit</button>
+        <button class="category-chip" data-category="Special">Special</button>
+        <button class="category-chip" data-category="Milkshakes">Milkshakes</button>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section section" id="menu">
+      <div class="section-heading menu-heading">
+        <div>
+          <span class="eyebrow">OUR DELICIOUS COLLECTION</span>
+          <h2>Explore our <span>menu</span></h2>
+          <p>Every flavor has a story. Find yours!</p>
+        </div>
+        <div class="search-box">
+          <span>⌕</span>
+          <input type="search" id="searchInput" placeholder="Search flavors...">
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-message" id="emptyMessage" hidden>No flavors found. Try another search!</p>
+    </section>
+
+    <!-- SPECIAL OFFER -->
+    <section class="offer-section section" id="offers">
+      <div class="offer-image">
+        <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=900" alt="Ice cream special offer">
+      </div>
+      <div class="offer-content">
+        <span class="eyebrow">A SWEET LITTLE SURPRISE</span>
+        <h2>Make today a little <span>sweeter!</span></h2>
+        <p>Buy 2 scoops and get 1 extra scoop on us. Because happiness is better when shared.</p>
+        <a href="#menu" class="btn btn-primary">Shop the offer ↗</a>
+        <small>*Special offer. While supplies last.</small>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section section" id="about">
+      <div class="about-content">
+        <span class="eyebrow">A STORY MADE OF SCOOPS</span>
+        <h2>Not just ice cream. It's a <span>feeling.</span></h2>
+        <p>At Sweet Scoop, we believe the little things make life special. That's why we create every flavor with care, using delicious ingredients and a whole lot of love.</p>
+        <p>From classic vanilla to exciting new creations, there's always something waiting to make your day.</p>
+        <a href="#menu" class="text-link">Discover our flavors →</a>
+      </div>
+      <div class="about-image">
+  <img src="https://assets.afcdn.com/recipe/20160317/12800_w1024h1024c1cx1872cy2808.jpg" alt="Pistachio ice cream">
+</div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews-section section">
+      <div class="section-heading">
+        <span class="eyebrow">SWEET WORDS</span>
+        <h2>Love from our <span>customers</span></h2>
+      </div>
+      <div class="review-grid">
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"The strawberry cheesecake flavor is absolutely amazing. My new favorite place!"</p>
+          <strong>— Sarah M.</strong>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Beautiful flavors, lovely presentation, and such a sweet experience."</p>
+          <strong>— Emma K.</strong>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"The chocolate collection is a dream. I will definitely order again!"</p>
+          <strong>— Olivia R.</strong>
+        </article>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section section">
+      <span class="eyebrow">STAY IN THE LOOP</span>
+      <h2>A little sweetness in your <span>inbox</span></h2>
+      <p>Subscribe for new flavors, sweet deals, and happy updates.</p>
+      <form id="newsletterForm" class="newsletter-form">
+        <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+        <button class="btn btn-primary" type="submit">Subscribe</button>
+      </form>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section section" id="contact">
+      <div>
+        <span class="eyebrow">LET'S TALK SWEET</span>
+        <h2>We'd love to hear <span>from you!</span></h2>
+        <p>Have a question or a suggestion? Send us a message.</p>
+        <div class="contact-details">
+          <p>✉ hello@sweetscoop.com</p>
+          <p>📍 Sweet Scoop Ice Cream Shop</p>
+          <p>🕒 Every day: 10 AM – 11 PM</p>
+        </div>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Your email" required>
+        <textarea placeholder="Write your message..." rows="5" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message ↗</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#home" class="logo">SWEET<span>SCOOP.</span></a>
+    <p>Life is better with a little ice cream. ♡</p>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#offers">Offers</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <small>© 2026 Sweet Scoop. Made with love.</small>
+  </footer>
+
+  <!-- CART OVERLAY -->
+  <div class="overlay" id="cartOverlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h2>Your Sweet Cart 🛒</h2>
+      <button class="close-btn" id="cartClose" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your cart is waiting for something sweet! 🍦</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">0 EGP</strong>
+      </div>
+      <button class="btn btn-primary checkout-btn" id="checkoutBtn">Checkout →</button>
+      <small>Delivery fees are calculated separately.</small>
+    </div>
+  </aside>
+
+  <!-- PRODUCT MODAL -->
+  <div class="modal-overlay" id="productModal">
+    <div class="modal-card">
+      <button class="close-btn modal-close" id="modalClose">✕</button>
+      <img id="modalImage" src="" alt="Product">
+      <div class="modal-info">
+        <span class="eyebrow">SWEET SCOOP SPECIAL</span>
+        <h2 id="modalName"></h2>
+        <p id="modalDescription"></p>
+        <strong id="modalPrice"></strong>
+        <button class="btn btn-primary" id="modalAdd">Add to Cart 🛒</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
